@@ -19,6 +19,9 @@ const POPULAR_PARKS = [
   { name: 'Tokyo Disneyland', location: 'Tokyo, Japan', country: 'JP', latitude: 35.6329, longitude: 139.8804 },
   { name: 'Universal Studios Japan', location: 'Osaka, Japan', country: 'JP', latitude: 34.6658, longitude: 135.4323 },
   { name: 'Europa-Park', location: 'Rust, Germany', country: 'DE', latitude: 48.2662, longitude: 7.7222 },
+  { name: 'Phantasialand', location: 'Brühl, Germany', country: 'DE', latitude: 50.7981, longitude: 6.8794 },
+  { name: 'Heide Park', location: 'Soltau, Germany', country: 'DE', latitude: 53.0244, longitude: 9.8781 },
+  { name: 'Movie Park Germany', location: 'Bottrop, Germany', country: 'DE', latitude: 51.6202, longitude: 6.9753 },
   { name: 'Alton Towers', location: 'Staffordshire, England', country: 'GB', latitude: 52.9875, longitude: -1.8881 },
 ];
 
