@@ -152,7 +152,7 @@ export function AttractionAnalysis({ attractions, selectedDate, crowdLevel }: At
             </div>
             <div className="flex items-center gap-2">
               <div className="w-3 h-3 rounded-full bg-red-500"></div>
-              <span className="text-sm">> 60 min</span>
+              <span className="text-sm">&gt; 60 min</span>
             </div>
           </div>
           <p className="text-xs text-muted-foreground mt-3">
