@@ -1,3 +1,21 @@
+export interface Attraction {
+  id: string;
+  name: string;
+  type: 'roller-coaster' | 'dark-ride' | 'water-ride' | 'family-ride' | 'thrill-ride' | 'show' | 'experience';
+  minHeight?: number;
+  duration?: number; // in minutes
+  description?: string;
+  popularity: 'low' | 'medium' | 'high' | 'very-high';
+}
+
+export interface QueueTime {
+  attractionId: string;
+  date: string;
+  time: string; // HH:MM format
+  estimatedWaitMinutes: number;
+  crowdLevel: 'very-low' | 'low' | 'medium' | 'high' | 'very-high';
+}
+
 export interface Park {
   id: string;
   name: string;
@@ -7,6 +25,7 @@ export interface Park {
   longitude: number;
   website?: string;
   addedAt: string;
+  attractions?: Attraction[];
 }
 
 export interface Holiday {

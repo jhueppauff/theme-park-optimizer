@@ -40,6 +40,20 @@ The app manages park data, holiday calendars, and crowd predictions while mainta
 - Progression: Park location detected → Identify country/region → Load appropriate holiday calendar → Apply local crowd patterns
 - Success criteria: Accurate recommendations regardless of park location worldwide
 
+**Attraction Queue Time Analysis**
+- Functionality: Display individual attraction details with estimated wait times throughout the day
+- Purpose: Help visitors plan their in-park strategy and prioritize high-demand attractions
+- Trigger: User selects "Attractions & Wait Times" tab for a specific park
+- Progression: Select park → Choose specific date → Review time-of-day options → View attraction-specific queue estimates
+- Success criteria: Clear display of queue times with visual indicators and realistic estimates based on crowd levels
+
+**Attraction Database**
+- Functionality: Comprehensive attraction data including ride types, height requirements, and popularity ratings
+- Purpose: Provide detailed context for queue time estimates and help with planning
+- Trigger: Automatic when viewing attraction analysis for parks
+- Progression: Park selected → Attraction data loaded → Display with queue estimates → Filter by ride type or wait time
+- Success criteria: Accurate attraction information with appropriate iconography and detailed descriptions
+
 ## Edge Case Handling
 
 **Missing Holiday Data** - Display confidence level indicators and suggest manual research for gaps
