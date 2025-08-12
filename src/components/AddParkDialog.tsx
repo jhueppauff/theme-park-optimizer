@@ -22,6 +22,9 @@ const POPULAR_PARKS = [
   { name: 'Phantasialand', location: 'Brühl, Germany', country: 'DE', latitude: 50.7981, longitude: 6.8794 },
   { name: 'Heide Park', location: 'Soltau, Germany', country: 'DE', latitude: 53.0244, longitude: 9.8781 },
   { name: 'Movie Park Germany', location: 'Bottrop, Germany', country: 'DE', latitude: 51.6202, longitude: 6.9753 },
+  { name: 'Efteling', location: 'Kaatsheuvel, Netherlands', country: 'NL', latitude: 51.6500, longitude: 5.0500 },
+  { name: 'Walibi Holland', location: 'Biddinghuizen, Netherlands', country: 'NL', latitude: 52.4411, longitude: 5.7500 },
+  { name: 'Toverland', location: 'Sevenum, Netherlands', country: 'NL', latitude: 51.4167, longitude: 6.0333 },
   { name: 'Alton Towers', location: 'Staffordshire, England', country: 'GB', latitude: 52.9875, longitude: -1.8881 },
 ];
 

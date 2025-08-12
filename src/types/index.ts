@@ -13,7 +13,7 @@ export interface Holiday {
   name: string;
   date: string;
   type: 'public' | 'school' | 'cultural' | 'religious';
-  impact: 'low' | 'medium' | 'high';
+  impact: 'low' | 'medium' | 'high' | 'very-high';
   country: string;
   region?: string;
 }
